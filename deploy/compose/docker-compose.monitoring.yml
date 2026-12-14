@@ -2,7 +2,7 @@
 # docker compose --project-directory . -f deploy/compose/docker-compose.yml -f deploy/compose/docker-compose.prod.yml -f deploy/compose/docker-compose.monitoring.yml up -d
 services:
   loki:
-    image: grafana/loki:3.0.0
+    image: grafana/loki:3.7.11
     volumes:
       - ./deploy/loki.yml:/etc/loki/local-config.yaml:ro
       - loki-data:/loki
